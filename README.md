@@ -1,36 +1,80 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🏨 Perfect Place - Hotel Booking Website
 
-## Getting Started
+Ин лоиҳа як вебсайти муосири фармоиши меҳмонхонаҳо (Hotel Booking) мебошад, ки дар асоси дизайни Figma бо истифода аз **Next.js 15** ва **Tailwind CSS** сохта шудааст.
 
-First, run the development server:
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Технологияҳо
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Дар ин лоиҳа технологияҳои зерин истифода шудаанд:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+* **Framework**: Next.js 15 (App Router)
+* **Styling**: Tailwind CSS
+* **Icons**: React Icons (Fa, Hi)
+* **Language**: TypeScript
+* **Animations**: Tailwind Transitions & Hover Effects
 
-## Learn More
+## ✨ Хусусиятҳо (Features)
 
-To learn more about Next.js, take a look at the following resources:
+1.  **Home Page**:
+    * **Hero Section**: Қисми болоӣ бо ҷустуҷӯи динамикӣ.
+    * **Hotels Grid**: Намоиши меҳмонхонаҳои машҳур бо нарх ва рейтинг.
+    * **Facilities**: Рӯйхати хизматрасониҳо бо иконкаҳои зебо.
+    * **About Us & History**: Маълумот дар бораи таърих ва фаъолияти ширкат.
+    * **Testimonials**: Фикру мулоҳизаҳои мизоҷон.
+    * **Location**: Харитаи макон бо формаи обунашавӣ.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+2.  **Hotel Detail Page**:
+    * Намоиши пурраи маълумоти меҳмонхона.
+    * Галереяи аксҳо ва маълумоти фурӯшанда.
+    * **FAQ (Accordion)**: Саволу ҷавобҳои тез-тез додашаванда бо функсияи кушодаву пӯшида шудан.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+3.  **Responsive Design**: Вебсайт дар телефон, планшет ва компютер хеле зебо намоён мешавад.
 
-## Deploy on Vercel
+## 🛠 Насбкунӣ ва Оғоз
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Барои ба кор даровардани лоиҳа дар компютери худ, ин қадамҳоро иҷро кунед:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1.  **Клон кардани лоиҳа**:
+    ```bash
+    git clone [https://github.com/username/project-name.git](https://github.com/username/project-name.git)
+    ```
+
+2.  **Гузаштан ба папкаи лоиҳа**:
+    ```bash
+    cd project-name
+    ```
+
+3.  **Насб кардани китобхонаҳо**:
+    ```bash
+    npm install
+    ```
+
+4.  **Оғози сервери маҳаллӣ (Development Mode)**:
+    ```bash
+    npm run dev
+    ```
+    Лоиҳа дар суроғаи `http://localhost:3000` (ё 3001) дастрас мешавад.
+
+## 📁 Сохтори папкаҳо
+
+```text
+app/
+  ├── hotel/
+  │   └── page.tsx      # Саҳифаи дуюм (Detail)
+  ├── layout.tsx        # Header ва Footer-и умумӣ
+  └── page.tsx          # Саҳифаи асосӣ (Home)
+components/
+  ├── AboutUs.tsx
+  ├── Facilities.tsx
+  ├── Faq.tsx           # FAQ Accordion
+  ├── Hero.tsx
+  └── Hotels.tsx
+public/                 # Аксҳо ва логотипҳо
+
+📝 Муаллиф
+Таҳиягар: [Nasim Qurbonaizoda]
+
+Дизайн: Figma Community
+
+⭐ Агар ин лоиҳа ба шумо маъқул шуд, "Star" монданро фаромӯш накунед!
